@@ -1,0 +1,18 @@
+{
+    "name": "Cayaware.MixamoImporter.EditorTools",
+    "rootNamespace": "Cayaware.MixamoImporter.EditorTools",
+    "references": [
+        "GUID:ea6d6e4f3a0cd2846a9d463faacc0950"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
