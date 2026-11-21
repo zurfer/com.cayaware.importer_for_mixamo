@@ -16,4 +16,4 @@ Entries can be nested: the deepest matching folder wins, so `Assets/Characters/P
 
 ## License
 
-MIT — see [LICENSE.md](LICENSE.md).
+MIT — see [LICENSE.md](https://github.com/zurfer/mixamo_importer/LICENSE.md).
