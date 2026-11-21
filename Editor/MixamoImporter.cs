@@ -103,7 +103,9 @@ namespace Cayaware.MixamoImporter.EditorTools
 
         // Converts an OS path (or already-asset path) into a project-relative
         // "Assets/..." path. Returns null if it's not under the project.
-        private static string ToAssetPath(string path)
+        // internal: the settings inspector reuses this to validate the folder
+        // picked in the browse dialog against the same rules the importer uses.
+        internal static string ToAssetPath(string path)
         {
             string p = path.Replace('\\', '/');
             string dataPath = Application.dataPath.Replace('\\', '/');
@@ -118,7 +120,8 @@ namespace Cayaware.MixamoImporter.EditorTools
 
         // Maps a project-relative "Assets/..." folder to its OS path. Handles the
         // project root folder "Assets" itself (used by whole-project entries).
-        private static string ToFileSystemPath(string assetFolderPath)
+        // internal: shared with the settings inspector for folder validation.
+        internal static string ToFileSystemPath(string assetFolderPath)
         {
             string dataPath = Application.dataPath;
             if (assetFolderPath.Equals("Assets", System.StringComparison.OrdinalIgnoreCase))
@@ -145,7 +148,9 @@ namespace Cayaware.MixamoImporter.EditorTools
 
         // Normalizes a configured folder to "Assets/..." with forward slashes and
         // no trailing slash. Returns null for blank input.
-        private static string NormalizeFolderPath(string folder)
+        // internal: shared with the settings inspector so what the user sees in
+        // the UI always matches what the importer will do at import time.
+        internal static string NormalizeFolderPath(string folder)
         {
             if (string.IsNullOrWhiteSpace(folder))
                 return null;
