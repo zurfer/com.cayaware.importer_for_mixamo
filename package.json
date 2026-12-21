@@ -6,7 +6,7 @@
   "unity": "2020.3",
   "repository": {
     "type": "git",
-    "url": "https://github.com/zurfer/mixamo_importer.git"
+    "url": "https://github.com/zurfer/com.cayaware.mixamo_importer.git"
   },
   "author": {
     "name": "Cayaware Games",
