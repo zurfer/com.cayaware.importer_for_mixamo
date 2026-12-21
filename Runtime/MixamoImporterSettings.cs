@@ -25,7 +25,7 @@ namespace Cayaware.MixamoImporter
     /// Create one via Assets > Create > Cayaware > Settings > Mixamo Importer Settings
     /// and place it anywhere in the project (one instance is used).
     /// </summary>
-    [CreateAssetMenu(fileName = "MixamoImporterSettings", menuName = "Cayaware/Mixamo Importer/Settings")]
+    [CreateAssetMenu(fileName = "MixamoImporterSettings", menuName = "Cayaware/Importer for Mixamo/Settings")]
     [NoAutoStaticsCleanup]
     public sealed class MixamoImporterSettings : ScriptableObject
     {

@@ -1,12 +1,12 @@
 {
-  "name": "com.cayaware.mixamo_importer",
+  "name": "com.cayaware.importer_for_mixamo",
   "version": "1.0.1",
   "displayName": "Importer for mixamo animations",
   "description": "Folder-based importer for mixamo animations that connects them to a correct avatar automatically.",
   "unity": "2020.3",
   "repository": {
     "type": "git",
-    "url": "https://github.com/zurfer/com.cayaware.mixamo_importer.git"
+    "url": "https://github.com/zurfer/com.cayaware.importer_for_mixamo.git"
   },
   "author": {
     "name": "Cayaware Games",
